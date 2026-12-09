@@ -1,4 +1,4 @@
-VLSI Learing 
+VLSI Leanring 
 
 &#x20; 
 
